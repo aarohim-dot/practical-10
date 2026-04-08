@@ -1,29 +1,20 @@
-<!DOCTYPE html>
 <html>
 <head>
-    <title>HTML Frames Example</title>
+    <title>HPractical 10</title>
 </head>
 <body>
-    <h2>Embedding Maps and External Pages</h2>
 
-    <!-- Frame for Google Maps -->
     <h3>Embedded Map</h3>
     <iframe 
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14604.123456789!2d79.0882!3d21.1458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c7c1f1f1f1f1%3A0x123456789abcdef!2sNagpur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1712345678901"
         width="600" 
-        height="400" 
-        style="border:0;" 
-        allowfullscreen="" 
-        loading="lazy">
+        height="400">
     </iframe>
-
-    <!-- Frame for an external webpage -->
     <h3>Embedded External Page</h3>
     <iframe 
         src="https://www.wikipedia.org" 
         width="600" 
-        height="400" 
-        style="border:1px solid black;">
+        height="400">
     </iframe>
 
 </body>
